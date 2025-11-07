@@ -24,7 +24,7 @@ export function Navigation() {
             <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center shadow-lg glow-pulse">
               <span className="text-primary-foreground font-bold text-lg">S</span>
             </div>
-            <span className="font-bold text-lg text-primary hidden sm:inline">Shakti</span>
+            <span className="font-bold text-lg text-primary hidden sm:inline">ShaktiRenewable</span>
           </Link>
 
           {/* Desktop Navigation */}
